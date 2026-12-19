@@ -1,0 +1,19 @@
+# Private evidence and local configuration
+private/
+screenshots/
+raw-evidence/
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.log
+*.evtx
+*.ndjson
+ossec.conf
+client.keys
+.env
+.env.*
+*.pem
+*.key
+*.zip
